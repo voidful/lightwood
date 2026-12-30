@@ -16,6 +16,7 @@ A Pytorch based framework that breaks down machine learning problems into smalle
 
 - Make it so simple that you can build predictive models with as little as one line of code.
 
+For a first prediction task, separate a few rows before fitting and keep their target values aside. Compare predictions with those values in the original row order. Review the [implementation](lightwood), [documentation](docs) and [tests](tests) to see how this version handles missing inputs. [Dependencies](requirements.txt)
 
 # Documentation
 Learn more from the [Lightwood's docs](https://docs.mindsdb.com/lightwood/info/).  
